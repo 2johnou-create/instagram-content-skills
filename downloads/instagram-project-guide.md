@@ -56,9 +56,11 @@ Choose one primary outcome with the creator. For a save, give viewers a reason t
 - Deliver only the detail needed for the request. For a calendar, give each proposed date, audience question, opening idea, format, asset or source needed and primary outcome. Mark each item as a proposal until there is evidence of scheduling or publication.
 - When finding a posting window, use the account's own dated audience-activity evidence where available. Record the source time zone, day of week and target time zone. Convert for the actual calendar date, including day changes. If the source zone is unknown or there is no hourly evidence, propose a practical test window labelled with the assumption. Follower activity alone does not establish an optimal time for a specific post.
 
-For a profile, platform adaptation, reply, collaboration pitch or brand-memory update, read [Profile, platform and community drafts](references/creator-context.md).
+For a profile, platform adaptation, reply, collaboration pitch or brand-memory update, read [Profile, platform and community drafts](#ig-field-strategy-creator-context).
 
 Keep editorial plans and message drafts private. Mark the exact asset and caption for each destination when handing them over for approval. Drafting a calendar, choosing a time or accepting a topic does not authorise publishing or sending. Honour existing approval for the same finished item and destination.
+
+<a name="ig-field-strategy-creator-context"></a>
 
 ## ig-field-strategy/references/creator-context.md
 
@@ -137,7 +139,7 @@ Start with the decision the creator needs to make. For example, if viewers shoul
 
 Use the authorised account's read-only insights, a supplied export or a dated snapshot. Verify the account, date range, source and time of retrieval. If access fails, state which evidence is missing and what would restore it. A screenshot with hidden dates or labels supports only what is visible. Keep raw private data out of public skill files.
 
-Separate account totals for a date range from individual post lifetime totals. Deduplicate repeated rows by post ID within one observation and use age since publication when comparing posts. Compare similar formats, lengths and distribution where the available data allows. Keep each platform's measures separate. For metric definitions, missing data, stale observations and calculations, consult [Reading the measurements](references/measurements.md).
+Separate account totals for a date range from individual post lifetime totals. Deduplicate repeated rows by post ID within one observation and use age since publication when comparing posts. Compare similar formats, lengths and distribution where the available data allows. Keep each platform's measures separate. For metric definitions, missing data, stale observations and calculations, consult [Reading the measurements](#ig-field-review-measurements).
 
 ## Interpret the change
 
@@ -146,6 +148,8 @@ Report the observation first, with its denominator and comparison window. Then g
 Select a feasible test. Specify the two versions, the single intended change, what should stay comparable, the primary measure and when to collect it. For a hook comparison, the maker might open one version with the finished object and another with the failed attempt. Keep the rest of the lesson, duration and caption comparable. Compare available retention data at the same post age, then repeat across similar topics. Sequential organic posts receive different audiences. Treat an early lead as directional and allow an inconclusive result when the denominators are small, the windows differ or results conflict.
 
 Return the few numbers that answer the decision, one limitation and one next experiment. A monitoring or review request stays read-only, including when the strongest recommendation is to publish a new version.
+
+<a name="ig-field-review-measurements"></a>
 
 ## ig-field-review/references/measurements.md
 

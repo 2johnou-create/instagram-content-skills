@@ -25,7 +25,9 @@ def build():
     ]
     for name in NAMES:
         source = ROOT / "skills" / name
-        documents = [source / "SKILL.md", *sorted((source / "references").glob("*.md"))]
+        references = sorted((source / "references").glob("*.md"))
+        documents = [source / "SKILL.md", *references]
+        anchors = {ref: f"{name}-{ref.stem}" for ref in references}
         with ZipFile(output / f"{name}.zip", "w") as archive:
             for document in documents:
                 if document.is_symlink() or not document.resolve().is_relative_to(source.resolve()):
@@ -33,7 +35,14 @@ def build():
                 relative = document.relative_to(source).as_posix()
                 data = document.read_bytes()
                 add_text(archive, f"{name}/{relative}", data)
-                sections.extend((f"## {name}/{relative}", data.decode().strip()))
+                body = data.decode().strip()
+                if document in anchors:
+                    sections.append(f'<a name="{anchors[document]}"></a>')
+                else:
+                    for ref, anchor in anchors.items():
+                        target = ref.relative_to(source).as_posix()
+                        body = body.replace(f"]({target})", f"](#{anchor})")
+                sections.extend((f"## {name}/{relative}", body))
             add_text(archive, f"{name}/LICENSE.txt", licence)
     sections.extend(("## Licence and credits", licence.decode().strip()))
     (output / "instagram-project-guide.md").write_text("\n\n".join(sections) + "\n", encoding="utf-8")
